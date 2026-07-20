@@ -1,0 +1,12 @@
+[
+  {
+    "ContainingType": "Ziursoftware_API.Controllers.MovimientosController",
+    "Method": "Get",
+    "RelativePath": "api/Movimientos",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  }
+]
