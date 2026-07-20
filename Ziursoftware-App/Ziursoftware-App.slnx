@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Ziursoftware-API/Ziursoftware-API.csproj" />
+  <Project Path="Ziursoftware-App.csproj" />
+</Solution>

@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "Ziursoftware-App.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\Ziursoftware-API\\Ziursoftware-API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

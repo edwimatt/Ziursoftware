@@ -1,0 +1,42 @@
+﻿@page "/Movimientos"
+@inject Ziursoftware_App.Services.MovimientoService Servicio
+
+<h3>Equipos Clasificados FIFA 2026</h3>
+
+@if (movimientos == null)
+{
+    <p>Cargando datos...</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Grupo</th>
+                <th>Equipo</th>
+                <th>Victorias</th>
+                <th>Puntos</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var m in movimientos)
+            {
+                <tr>
+                    <td>@m.Grupo</td>
+                    <td>@m.Equipo</td>
+                    <td>@m.Victorias</td>
+                    <td>@m.Puntos</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<Ziursoftware_App.Models.Movimiento>? movimientos;
+
+    protected override async Task OnInitializedAsync()
+    {
+        movimientos = await Servicio.ObtenerMovimientosAsync();
+    }
+}

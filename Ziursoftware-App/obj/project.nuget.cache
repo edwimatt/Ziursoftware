@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "o2cF1YmqWzA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\garla\\source\\repos\\Ziursoftware-App\\Ziursoftware-App.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\garla\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.10\\microsoft.aspnetcore.app.internal.assets.10.0.10.nupkg.sha512"
+  ],
+  "logs": []
+}
